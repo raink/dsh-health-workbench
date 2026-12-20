@@ -4,9 +4,9 @@
 
 ## 截图
 
-以下截图是 DSH 内的实际界面，使用 `examples/demo-30d` 的**合成演示数据**，不代表任何真实个人健康记录。截图中的其他工作区/会话和右侧历史对话已做模糊处理。
+以下截图是 DSH 内的实际界面，使用 `examples/demo-30d` 的**合成演示数据**，不代表任何真实个人健康记录。截图中的其他工作区/会话已做模糊处理。
 
-![健康工作台：30 天概览与指标卡](docs/screenshots/overview.png)
+![健康工作台：30 天概览与 AI 建议](docs/screenshots/overview.png)
 
 ![关注变化与活动趋势](docs/screenshots/insights.png)
 
