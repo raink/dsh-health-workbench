@@ -1,0 +1,60 @@
+{
+  "name": "dsh-health-workbench",
+  "version": "0.1.0",
+  "description": "Apple Health workbench for DeepSeek Harness: local import, trends dashboard, in-page AI assistant and AI-editable card layout.",
+  "license": "MIT",
+  "author": "raink",
+  "homepage": "https://github.com/raink/dsh-health-workbench#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raink/dsh-health-workbench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raink/dsh-health-workbench/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "apple-health",
+    "healthkit",
+    "health",
+    "dashboard"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/health-baseline.js && node --check lib/health-core.js && node --check lib/health-filter.js && node --check lib/health-parse.js && node --check lib/health-store.js"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

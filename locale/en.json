@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Health workbench",
+    "description": "Turns an Apple Health export into a local health workbench in DSH: open Health from the left sidebar, import the Health app's .zip (localized file names supported) or .xml, and see trends for steps, sleep, resting heart rate, HRV, weight and workouts. The right side of the page embeds a real DSH conversation with the native model picker, attachments and permission control; its independent session uses the health data directory as workspace, and the assistant reads aggregated metrics and reshapes the card layout through the health_workbench tool. Data stays on this Mac in ~/.dsh/storages/health-workbench by default and can be moved to a custom directory in Settings; chats live in DSH session records. Disabling or removing the plugin removes the page while stored data remains there."
+  }
+}
