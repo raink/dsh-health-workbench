@@ -30,7 +30,7 @@ dsh plugin --profile desktop add github:raink/dsh-health-workbench#<完整 commi
 
 ## 更多截图
 
-![关注变化与活动趋势](docs/screenshots/insights.png)
+![关注变化与活动趋势](https://raw.githubusercontent.com/raink/dsh-health-workbench/main/docs/screenshots/insights.png)
 
 以上截图使用 `examples/demo-30d` 的**合成演示数据**，其他工作区/会话已做模糊处理，不代表任何真实个人健康记录。
 
