@@ -2,6 +2,14 @@
 
 把 Apple 健康的导出数据变成 DSH 里的一个常驻工作台：左侧栏点 **健康** 打开独立页面，导入健康导出的 `.zip` 或 `.xml`，查看本机的健康趋势。页面右侧内嵌的是真正的 DSH 对话（原生模型选择、附件和权限控制都在），但它固定绑定到「设置 → 健康数据目录」对应的 DSH 会话工作区，不与主区其它任务共用会话上下文。中文等非英文系统导出的压缩包主 XML 可能叫 `导出.xml`；插件按内容（`<HealthData>`）识别，不依赖文件名。
 
+## 截图
+
+以下截图使用 `examples/demo-30d` 的**合成演示数据**，不代表任何真实个人健康记录。
+
+![健康工作台：30 天概览与指标卡](docs/screenshots/overview.png)
+
+![关注变化与活动趋势](docs/screenshots/insights.png)
+
 ## 用法
 
 1. 在 iPhone「健康」→ 右上角头像 →「导出所有健康数据」，把生成的 `.zip`（中文系统常叫 `导出.zip`）保存到「文件」；可用 iPhone 镜像或隔空投送放到 Mac。
@@ -45,6 +53,11 @@
 - 这是静态的本地 bundle，无构建步骤：Host `index.js` 使用 Node 内置模块与相对导入；Client `client.js` 是浏览器模块表工厂，只 `require('react')`。
 - 安装方式：DSH 的 Plugins → 从本地目录安装，或 `plugin_manager` 的 `install_bundle` 指向本目录。
 - 依赖的 DSH 接口：`webServer.register`、`tools.register`；Client slots `main` / `sidebar.panellist`，并通过 `conversation.content` Component Factory 把官方原生会话嵌进页面（`SessionProvider session={专用引用}` + 自声明的 `health-workbench.conversation` session slot），同时用 `ctx.workspaces` / `ctx.sessions` 确保设置的健康数据目录有对应的 DSH 工作区，并在其中保留专用会话。早期版本的 `/chat` 自定义问答和 `llm.stream` 已不再被页面使用，仅保留接口兼容。
+
+## 演示数据
+
+- `examples/demo-30d/` 是完全合成的 30 天记录（2026-11-20 至 2026-12-19），用于界面截图和演示；文件说明见 `examples/demo-30d/README.md`。
+- 生成脚本是 `scripts/generate-demo-data.mjs`，可传 `--end YYYY-MM-DD` 重生成；`npm run check` 会检查它的语法。
 
 ## 许可证
 

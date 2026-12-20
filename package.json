@@ -36,10 +36,13 @@
     "locale",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "docs",
+    "examples",
+    "scripts"
   ],
   "scripts": {
-    "check": "node --check index.js && node --check client.js && node --check lib/health-baseline.js && node --check lib/health-core.js && node --check lib/health-filter.js && node --check lib/health-parse.js && node --check lib/health-store.js"
+    "check": "node --check index.js && node --check client.js && node --check lib/health-baseline.js && node --check lib/health-core.js && node --check lib/health-filter.js && node --check lib/health-parse.js && node --check lib/health-store.js && node --check scripts/generate-demo-data.mjs"
   },
   "engines": {
     "dsh": "^0.3.0-rc.4"

@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "title": "健康工作台 · 30 天演示",
+  "subtitle": "Apple 健康 · 合成演示数据（非真实健康记录）",
+  "firstScreen": [
+    {
+      "id": "c1",
+      "type": "stat",
+      "metric": "restingHeartRate",
+      "title": "静息心率",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c2",
+      "type": "stat",
+      "metric": "sleepHours",
+      "title": "睡眠",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c3",
+      "type": "stat",
+      "metric": "weightKg",
+      "title": "体重",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c4",
+      "type": "stat",
+      "metric": "steps",
+      "title": "步数",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c5",
+      "type": "stat",
+      "metric": "activeEnergyKcal",
+      "title": "活动能量",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c6",
+      "type": "stat",
+      "metric": "vo2Max",
+      "title": "最大摄氧量",
+      "days": 30,
+      "span": "third"
+    },
+    {
+      "id": "c7",
+      "type": "stat",
+      "metric": "exerciseMinutes",
+      "title": "锻炼分钟",
+      "days": 7,
+      "span": "third"
+    },
+    {
+      "id": "c8",
+      "type": "stat",
+      "metric": "hrvMs",
+      "title": "HRV (SDNN)",
+      "days": 7,
+      "span": "third"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c9",
+      "type": "chart",
+      "metric": "steps",
+      "title": "步数趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c10",
+      "type": "chart",
+      "metric": "sleepHours",
+      "title": "睡眠趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c11",
+      "type": "chart",
+      "metric": "restingHeartRate",
+      "title": "静息心率趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c12",
+      "type": "chart",
+      "metric": "hrvMs",
+      "title": "HRV (SDNN)趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c13",
+      "type": "chart",
+      "metric": "activeEnergyKcal",
+      "title": "活动能量趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c14",
+      "type": "chart",
+      "metric": "exerciseMinutes",
+      "title": "锻炼分钟趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c15",
+      "type": "chart",
+      "metric": "weightKg",
+      "title": "体重趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c16",
+      "type": "chart",
+      "metric": "vo2Max",
+      "title": "最大摄氧量趋势",
+      "days": 30,
+      "span": "half"
+    },
+    {
+      "id": "c17",
+      "type": "workouts",
+      "title": "最近训练",
+      "days": 30,
+      "limit": 5,
+      "span": "full"
+    }
+  ],
+  "updatedBy": "default",
+  "updatedAt": "2026-12-20T06:32:46.539Z"
+}
