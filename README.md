@@ -1,14 +1,38 @@
 # 健康工作台 · DSH 插件
 
+[![健康工作台：30 天概览与 AI 建议](https://raw.githubusercontent.com/raink/dsh-health-workbench/main/docs/screenshots/overview.png?raw=1)](docs/screenshots/overview.png)
+
+> 截图使用 `examples/demo-30d` 的合成演示数据；其他工作区/会话已模糊处理，不代表真实个人健康记录。
+
 把 Apple 健康的导出数据变成 DSH 里的一个常驻工作台：左侧栏点 **健康** 打开独立页面，导入健康导出的 `.zip` 或 `.xml`，查看本机的健康趋势。页面右侧内嵌的是真正的 DSH 对话（原生模型选择、附件和权限控制都在），但它固定绑定到「设置 → 健康数据目录」对应的 DSH 会话工作区，不与主区其它任务共用会话上下文。中文等非英文系统导出的压缩包主 XML 可能叫 `导出.xml`；插件按内容（`<HealthData>`）识别，不依赖文件名。
 
-## 截图
+## 安装
 
-以下截图是 DSH 内的实际界面，使用 `examples/demo-30d` 的**合成演示数据**，不代表任何真实个人健康记录。截图中的其他工作区/会话已做模糊处理。
+需要 **DSH 0.3.0-rc.4** 或与 `engines.dsh` 兼容的版本。可以直接从 GitHub 安装，不需要等待 npm 发布。
 
-![健康工作台：30 天概览与 AI 建议](docs/screenshots/overview.png)
+在 DSH 里对助手说：
+
+> 用 `plugin_manager` 的 `install_bundle` 安装 GitHub 插件 `github:raink/dsh-health-workbench`
+
+或者，使用与 DSH 同版本的 `dsh` CLI：
+
+```sh
+dsh plugin --profile desktop add github:raink/dsh-health-workbench
+```
+
+`desktop` 可以换成你实际使用的 profile 名。建议固定到一个完整提交，避免 `main` 后续变化改变安装内容：
+
+```sh
+dsh plugin --profile desktop add github:raink/dsh-health-workbench#<完整 commit SHA>
+```
+
+安装完成后重启 DSH，打开左侧栏的 **健康**。插件没有构建步骤，不需要授权 prepare 脚本；DSH 会在安装时检查 `engines.dsh`。如果 `dsh` CLI 版本低于 0.3.0-rc.4，安装会被拒绝，请升级 CLI 或改用 DSH Desktop 里的插件管理器。
+
+## 更多截图
 
 ![关注变化与活动趋势](docs/screenshots/insights.png)
+
+以上截图使用 `examples/demo-30d` 的**合成演示数据**，其他工作区/会话已做模糊处理，不代表任何真实个人健康记录。
 
 ## 用法
 
