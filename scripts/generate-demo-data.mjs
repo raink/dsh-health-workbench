@@ -68,9 +68,9 @@ function addWorkout(i, type, label, startTime, durationMin, energyKcal, distance
 
 for (let i = 0; i < dayCount; i++) {
   const dow = dateObjects[i].getUTCDay();
-  if (dow === 2) addWorkout(i, 'FunctionalStrengthTraining', '力量训练', '19:00', 34 + Math.round(rand() * 10), 205 + Math.round(rand() * 40));
-  if (dow === 4) addWorkout(i, 'Running', '户外跑步', '07:20', 28 + Math.round(rand() * 10), 280 + Math.round(rand() * 50), round1(4.6 + rand() * 1.2));
-  if (dow === 6) addWorkout(i, 'Walking', '户外步行', '10:10', 38 + Math.round(rand() * 14), 145 + Math.round(rand() * 40), round1(3.1 + rand() * 0.7));
+  if (dow === 2) addWorkout(i, 'FunctionalStrengthTraining', '力量训练', '19:00', 12 + Math.round(rand() * 6), 85 + Math.round(rand() * 30));
+  if (dow === 4) addWorkout(i, 'Running', '户外跑步', '07:20', 14 + Math.round(rand() * 5), 120 + Math.round(rand() * 30), round1(1.8 + rand() * 0.4));
+  if (dow === 6) addWorkout(i, 'Walking', '户外步行', '10:10', 16 + Math.round(rand() * 4), 60 + Math.round(rand() * 20), round1(1.2 + rand() * 0.3));
 }
 
 const days = [];
@@ -82,18 +82,20 @@ for (let i = 0; i < dayCount; i++) {
   const recovering = i >= 27;
   const workoutsToday = workoutByDate.get(date) || [];
 
-  const stepBase = 8300 + (weekend ? 1900 : 0) + Math.sin(i * 0.82) * 650 + (rand() - 0.5) * 1400 - (dow === 1 ? 550 : 0);
-  const steps = Math.round(clamp(stepBase, 4200, 16800));
+  // Intentionally below the 8,000-step reference: this is a 'needs attention' demo month.
+  const stepBase = 5900 + (weekend ? 450 : 0) + Math.sin(i * 0.82) * 420 + (rand() - 0.5) * 900 - (dow === 1 ? 350 : 0);
+  const steps = Math.round(clamp(stepBase, 3800, 7600));
   const watchSteps = steps;
   const phoneSteps = Math.round(watchSteps * (0.70 + 0.05 * Math.sin(i * 0.7) + rand() * 0.06));
 
-  const sleepBase = 7.65 + (weekend ? 0.3 : 0) + Math.sin(i * 0.59) * 0.25 + (rand() - 0.5) * 0.3;
-  const sleepHours = round1(recovering ? [6.6, 6.2, 5.9][i - 27] : clamp(sleepBase, 6.8, 8.8));
+  // Every night is 5.8 hours: a clear, consistent sleep-deficit demo.
+  const sleepHours = 5.8;
   const restingHeartRate = Math.round(recovering ? [62, 64, 66][i - 27] : clamp(56 + Math.sin(i * 0.5) * 1.3 + (rand() - 0.5) * 1.8, 51, 62));
   const hrvMs = round1(recovering ? [49, 45, 42][i - 27] : clamp(56 + Math.sin(i * 0.62) * 3.3 + (rand() - 0.5) * 4.2, 46, 66));
-  const activeEnergyKcal = Math.round(clamp(steps * 0.034 + 68 + (weekend ? 35 : 0) + (rand() - 0.5) * 22, 180, 720));
-  const exerciseBase = 20 + (weekend ? 7 : 0) + (workoutsToday.length ? 22 : 0) + Math.sin(i * 0.47) * 4 + (rand() - 0.5) * 5;
-  const exerciseMinutes = Math.round(clamp(exerciseBase, 12, 72));
+  const activeEnergyKcal = Math.round(clamp(steps * 0.026 + 40 + (weekend ? 10 : 0) + (rand() - 0.5) * 14, 120, 230));
+  // Below the 150 min/week (about 21.4 min/day) reference in every window.
+  const exerciseBase = 11 + (weekend ? 2 : 0) + (workoutsToday.length ? 4 : 0) + Math.sin(i * 0.47) * 2.5 + (rand() - 0.5) * 3;
+  const exerciseMinutes = Math.round(clamp(exerciseBase, 5, 20));
   const weightKg = round1(62.4 - i * 0.018 + (rand() - 0.5) * 0.16);
   const hasVo2 = i % 3 === 0 || i === dayCount - 1;
   const vo2Max = hasVo2 ? round1(clamp(41.7 + i * 0.018 + (rand() - 0.5) * 0.25, 40.8, 43.0)) : null;

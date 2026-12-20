@@ -1,9 +1,9 @@
 {
   "version": 2,
   "meta": {
-    "importedAt": "2026-12-20T06:32:46.536Z",
+    "importedAt": "2026-12-20T06:40:31.968Z",
     "sourceFile": "demo-health-30d（合成演示）",
-    "fileSize": 14842,
+    "fileSize": 14830,
     "isZip": false,
     "recordCount": 234,
     "usedRecords": 234,
@@ -116,756 +116,756 @@
   "days": [
     {
       "date": "2026-11-20",
-      "steps": 8773,
-      "sleepHours": 7.6,
-      "restingHeartRate": 56,
-      "hrvMs": 58,
-      "activeEnergyKcal": 375,
-      "exerciseMinutes": 18,
-      "weightKg": 62.4,
-      "vo2Max": 41.6,
+      "steps": 6204,
+      "sleepHours": 5.8,
+      "restingHeartRate": 55,
+      "hrvMs": 56.5,
+      "activeEnergyKcal": 208,
+      "exerciseMinutes": 12,
+      "weightKg": 62.3,
+      "vo2Max": 41.7,
       "src": {
         "Apple Watch": {
-          "steps": 8773,
-          "sleepHours": 7.6,
-          "restingHeartRate": 56,
-          "hrvMs": 58,
-          "activeEnergyKcal": 375,
-          "exerciseMinutes": 18,
-          "weightKg": 62.4,
-          "vo2Max": 41.6
+          "steps": 6204,
+          "sleepHours": 5.8,
+          "restingHeartRate": 55,
+          "hrvMs": 56.5,
+          "activeEnergyKcal": 208,
+          "exerciseMinutes": 12,
+          "weightKg": 62.3,
+          "vo2Max": 41.7
         },
         "iPhone": {
-          "steps": 6220
+          "steps": 4399
         }
       }
     },
     {
       "date": "2026-11-21",
-      "steps": 11332,
-      "sleepHours": 8.2,
+      "steps": 6456,
+      "sleepHours": 5.8,
       "restingHeartRate": 57,
-      "hrvMs": 58.2,
-      "activeEnergyKcal": 488,
-      "exerciseMinutes": 49,
-      "weightKg": 62.3,
+      "hrvMs": 59.4,
+      "activeEnergyKcal": 219,
+      "exerciseMinutes": 18,
+      "weightKg": 62.4,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 11332,
-          "sleepHours": 8.2,
+          "steps": 6456,
+          "sleepHours": 5.8,
           "restingHeartRate": 57,
-          "hrvMs": 58.2,
-          "activeEnergyKcal": 488,
-          "exerciseMinutes": 49,
-          "weightKg": 62.3
+          "hrvMs": 59.4,
+          "activeEnergyKcal": 219,
+          "exerciseMinutes": 18,
+          "weightKg": 62.4
         },
         "iPhone": {
-          "steps": 8818
+          "steps": 5103
         }
       }
     },
     {
       "date": "2026-11-22",
-      "steps": 10263,
-      "sleepHours": 8.3,
-      "restingHeartRate": 57,
-      "hrvMs": 58.3,
-      "activeEnergyKcal": 446,
-      "exerciseMinutes": 31,
-      "weightKg": 62.4,
+      "steps": 6422,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 61.1,
+      "activeEnergyKcal": 221,
+      "exerciseMinutes": 15,
+      "weightKg": 62.3,
       "src": {
         "Apple Watch": {
-          "steps": 10263,
-          "sleepHours": 8.3,
-          "restingHeartRate": 57,
-          "hrvMs": 58.3,
-          "activeEnergyKcal": 446,
-          "exerciseMinutes": 31,
-          "weightKg": 62.4
+          "steps": 6422,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 61.1,
+          "activeEnergyKcal": 221,
+          "exerciseMinutes": 15,
+          "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 8288
+          "steps": 4879
         }
       }
     },
     {
       "date": "2026-11-23",
-      "steps": 8390,
-      "sleepHours": 8,
-      "restingHeartRate": 57,
-      "hrvMs": 60.3,
-      "activeEnergyKcal": 346,
-      "exerciseMinutes": 23,
-      "weightKg": 62.4,
-      "vo2Max": 41.7,
+      "steps": 5564,
+      "sleepHours": 5.8,
+      "restingHeartRate": 58,
+      "hrvMs": 59.9,
+      "activeEnergyKcal": 181,
+      "exerciseMinutes": 14,
+      "weightKg": 62.3,
+      "vo2Max": 41.8,
       "src": {
         "Apple Watch": {
-          "steps": 8390,
-          "sleepHours": 8,
-          "restingHeartRate": 57,
-          "hrvMs": 60.3,
-          "activeEnergyKcal": 346,
-          "exerciseMinutes": 23,
-          "weightKg": 62.4,
-          "vo2Max": 41.7
+          "steps": 5564,
+          "sleepHours": 5.8,
+          "restingHeartRate": 58,
+          "hrvMs": 59.9,
+          "activeEnergyKcal": 181,
+          "exerciseMinutes": 14,
+          "weightKg": 62.3,
+          "vo2Max": 41.8
         },
         "iPhone": {
-          "steps": 6337
+          "steps": 4330
         }
       }
     },
     {
       "date": "2026-11-24",
-      "steps": 7609,
-      "sleepHours": 7.9,
-      "restingHeartRate": 57,
-      "hrvMs": 56.3,
-      "activeEnergyKcal": 337,
-      "exerciseMinutes": 46,
+      "steps": 5560,
+      "sleepHours": 5.8,
+      "restingHeartRate": 58,
+      "hrvMs": 57.4,
+      "activeEnergyKcal": 179,
+      "exerciseMinutes": 18,
       "weightKg": 62.3,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 7609,
-          "sleepHours": 7.9,
-          "restingHeartRate": 57,
-          "hrvMs": 56.3,
-          "activeEnergyKcal": 337,
-          "exerciseMinutes": 46,
+          "steps": 5560,
+          "sleepHours": 5.8,
+          "restingHeartRate": 58,
+          "hrvMs": 57.4,
+          "activeEnergyKcal": 179,
+          "exerciseMinutes": 18,
           "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 5755
+          "steps": 4083
         }
       }
     },
     {
       "date": "2026-11-25",
-      "steps": 8373,
-      "sleepHours": 7.6,
-      "restingHeartRate": 56,
-      "hrvMs": 56.5,
-      "activeEnergyKcal": 345,
-      "exerciseMinutes": 23,
+      "steps": 5472,
+      "sleepHours": 5.8,
+      "restingHeartRate": 58,
+      "hrvMs": 56.2,
+      "activeEnergyKcal": 176,
+      "exerciseMinutes": 14,
       "weightKg": 62.3,
       "src": {
         "Apple Watch": {
-          "steps": 8373,
-          "sleepHours": 7.6,
-          "restingHeartRate": 56,
-          "hrvMs": 56.5,
-          "activeEnergyKcal": 345,
-          "exerciseMinutes": 23,
+          "steps": 5472,
+          "sleepHours": 5.8,
+          "restingHeartRate": 58,
+          "hrvMs": 56.2,
+          "activeEnergyKcal": 176,
+          "exerciseMinutes": 14,
           "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 5985
+          "steps": 3763
         }
       }
     },
     {
       "date": "2026-11-26",
-      "steps": 7899,
-      "sleepHours": 7.5,
+      "steps": 5135,
+      "sleepHours": 5.8,
       "restingHeartRate": 56,
-      "hrvMs": 55.7,
-      "activeEnergyKcal": 339,
-      "exerciseMinutes": 41,
-      "weightKg": 62.2,
-      "vo2Max": 41.9,
+      "hrvMs": 52.6,
+      "activeEnergyKcal": 174,
+      "exerciseMinutes": 16,
+      "weightKg": 62.3,
+      "vo2Max": 41.8,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 7899,
-          "sleepHours": 7.5,
+          "steps": 5135,
+          "sleepHours": 5.8,
           "restingHeartRate": 56,
-          "hrvMs": 55.7,
-          "activeEnergyKcal": 339,
-          "exerciseMinutes": 41,
-          "weightKg": 62.2,
-          "vo2Max": 41.9
+          "hrvMs": 52.6,
+          "activeEnergyKcal": 174,
+          "exerciseMinutes": 16,
+          "weightKg": 62.3,
+          "vo2Max": 41.8
         },
         "iPhone": {
-          "steps": 5453
+          "steps": 3433
         }
       }
     },
     {
       "date": "2026-11-27",
-      "steps": 8407,
-      "sleepHours": 7.6,
-      "restingHeartRate": 55,
-      "hrvMs": 51,
-      "activeEnergyKcal": 351,
-      "exerciseMinutes": 19,
-      "weightKg": 62.2,
+      "steps": 5485,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 53.4,
+      "activeEnergyKcal": 177,
+      "exerciseMinutes": 9,
+      "weightKg": 62.3,
       "src": {
         "Apple Watch": {
-          "steps": 8407,
-          "sleepHours": 7.6,
-          "restingHeartRate": 55,
-          "hrvMs": 51,
-          "activeEnergyKcal": 351,
-          "exerciseMinutes": 19,
-          "weightKg": 62.2
+          "steps": 5485,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 53.4,
+          "activeEnergyKcal": 177,
+          "exerciseMinutes": 9,
+          "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 5608
+          "steps": 3747
         }
       }
     },
     {
       "date": "2026-11-28",
-      "steps": 10453,
-      "sleepHours": 7.8,
-      "restingHeartRate": 55,
-      "hrvMs": 53.2,
-      "activeEnergyKcal": 457,
-      "exerciseMinutes": 48,
-      "weightKg": 62.3,
+      "steps": 6750,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 51.7,
+      "activeEnergyKcal": 219,
+      "exerciseMinutes": 15,
+      "weightKg": 62.2,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 10453,
-          "sleepHours": 7.8,
-          "restingHeartRate": 55,
-          "hrvMs": 53.2,
-          "activeEnergyKcal": 457,
-          "exerciseMinutes": 48,
-          "weightKg": 62.3
+          "steps": 6750,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 51.7,
+          "activeEnergyKcal": 219,
+          "exerciseMinutes": 15,
+          "weightKg": 62.2
         },
         "iPhone": {
-          "steps": 7550
+          "steps": 4621
         }
       }
     },
     {
       "date": "2026-11-29",
-      "steps": 10592,
-      "sleepHours": 7.7,
+      "steps": 6403,
+      "sleepHours": 5.8,
       "restingHeartRate": 55,
-      "hrvMs": 52.8,
-      "activeEnergyKcal": 468,
-      "exerciseMinutes": 23,
-      "weightKg": 62.3,
-      "vo2Max": 41.8,
+      "hrvMs": 55.9,
+      "activeEnergyKcal": 213,
+      "exerciseMinutes": 11,
+      "weightKg": 62.2,
+      "vo2Max": 41.9,
       "src": {
         "Apple Watch": {
-          "steps": 10592,
-          "sleepHours": 7.7,
+          "steps": 6403,
+          "sleepHours": 5.8,
           "restingHeartRate": 55,
-          "hrvMs": 52.8,
-          "activeEnergyKcal": 468,
-          "exerciseMinutes": 23,
-          "weightKg": 62.3,
-          "vo2Max": 41.8
+          "hrvMs": 55.9,
+          "activeEnergyKcal": 213,
+          "exerciseMinutes": 11,
+          "weightKg": 62.2,
+          "vo2Max": 41.9
         },
         "iPhone": {
-          "steps": 7608
+          "steps": 4700
         }
       }
     },
     {
       "date": "2026-11-30",
-      "steps": 8586,
-      "sleepHours": 7.6,
-      "restingHeartRate": 56,
-      "hrvMs": 55.3,
-      "activeEnergyKcal": 352,
-      "exerciseMinutes": 17,
-      "weightKg": 62.2,
+      "steps": 6139,
+      "sleepHours": 5.8,
+      "restingHeartRate": 54,
+      "hrvMs": 54.8,
+      "activeEnergyKcal": 203,
+      "exerciseMinutes": 8,
+      "weightKg": 62.3,
       "src": {
         "Apple Watch": {
-          "steps": 8586,
-          "sleepHours": 7.6,
-          "restingHeartRate": 56,
-          "hrvMs": 55.3,
-          "activeEnergyKcal": 352,
-          "exerciseMinutes": 17,
-          "weightKg": 62.2
+          "steps": 6139,
+          "sleepHours": 5.8,
+          "restingHeartRate": 54,
+          "hrvMs": 54.8,
+          "activeEnergyKcal": 203,
+          "exerciseMinutes": 8,
+          "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 6468
+          "steps": 4634
         }
       }
     },
     {
       "date": "2026-12-01",
-      "steps": 8432,
-      "sleepHours": 7.8,
+      "steps": 5944,
+      "sleepHours": 5.8,
       "restingHeartRate": 55,
-      "hrvMs": 55.7,
-      "activeEnergyKcal": 350,
-      "exerciseMinutes": 37,
-      "weightKg": 62.2,
+      "hrvMs": 58.4,
+      "activeEnergyKcal": 192,
+      "exerciseMinutes": 14,
+      "weightKg": 62.3,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 8432,
-          "sleepHours": 7.8,
+          "steps": 5944,
+          "sleepHours": 5.8,
           "restingHeartRate": 55,
-          "hrvMs": 55.7,
-          "activeEnergyKcal": 350,
-          "exerciseMinutes": 37,
-          "weightKg": 62.2
+          "hrvMs": 58.4,
+          "activeEnergyKcal": 192,
+          "exerciseMinutes": 14,
+          "weightKg": 62.3
         },
         "iPhone": {
-          "steps": 6792
+          "steps": 4727
         }
       }
     },
     {
       "date": "2026-12-02",
-      "steps": 8430,
-      "sleepHours": 7.9,
+      "steps": 5648,
+      "sleepHours": 5.8,
       "restingHeartRate": 56,
-      "hrvMs": 60.1,
-      "activeEnergyKcal": 362,
-      "exerciseMinutes": 18,
+      "hrvMs": 57.2,
+      "activeEnergyKcal": 186,
+      "exerciseMinutes": 11,
       "weightKg": 62.2,
-      "vo2Max": 41.8,
+      "vo2Max": 41.9,
       "src": {
         "Apple Watch": {
-          "steps": 8430,
-          "sleepHours": 7.9,
+          "steps": 5648,
+          "sleepHours": 5.8,
           "restingHeartRate": 56,
-          "hrvMs": 60.1,
-          "activeEnergyKcal": 362,
-          "exerciseMinutes": 18,
+          "hrvMs": 57.2,
+          "activeEnergyKcal": 186,
+          "exerciseMinutes": 11,
           "weightKg": 62.2,
-          "vo2Max": 41.8
+          "vo2Max": 41.9
         },
         "iPhone": {
-          "steps": 6596
+          "steps": 4247
         }
       }
     },
     {
       "date": "2026-12-03",
-      "steps": 7682,
-      "sleepHours": 7.9,
+      "steps": 5074,
+      "sleepHours": 5.8,
       "restingHeartRate": 56,
-      "hrvMs": 58,
-      "activeEnergyKcal": 324,
-      "exerciseMinutes": 40,
-      "weightKg": 62.1,
+      "hrvMs": 58.9,
+      "activeEnergyKcal": 176,
+      "exerciseMinutes": 15,
+      "weightKg": 62.2,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 7682,
-          "sleepHours": 7.9,
+          "steps": 5074,
+          "sleepHours": 5.8,
           "restingHeartRate": 56,
-          "hrvMs": 58,
-          "activeEnergyKcal": 324,
-          "exerciseMinutes": 40,
-          "weightKg": 62.1
+          "hrvMs": 58.9,
+          "activeEnergyKcal": 176,
+          "exerciseMinutes": 15,
+          "weightKg": 62.2
         },
         "iPhone": {
-          "steps": 5823
+          "steps": 3723
         }
       }
     },
     {
       "date": "2026-12-04",
-      "steps": 8216,
-      "sleepHours": 8,
-      "restingHeartRate": 56,
-      "hrvMs": 57.3,
-      "activeEnergyKcal": 351,
-      "exerciseMinutes": 21,
-      "weightKg": 62.2,
+      "steps": 5775,
+      "sleepHours": 5.8,
+      "restingHeartRate": 57,
+      "hrvMs": 58.9,
+      "activeEnergyKcal": 190,
+      "exerciseMinutes": 10,
+      "weightKg": 62.1,
       "src": {
         "Apple Watch": {
-          "steps": 8216,
-          "sleepHours": 8,
-          "restingHeartRate": 56,
-          "hrvMs": 57.3,
-          "activeEnergyKcal": 351,
-          "exerciseMinutes": 21,
-          "weightKg": 62.2
+          "steps": 5775,
+          "sleepHours": 5.8,
+          "restingHeartRate": 57,
+          "hrvMs": 58.9,
+          "activeEnergyKcal": 190,
+          "exerciseMinutes": 10,
+          "weightKg": 62.1
         },
         "iPhone": {
-          "steps": 5742
+          "steps": 4198
         }
       }
     },
     {
       "date": "2026-12-05",
-      "steps": 9799,
-      "sleepHours": 8,
-      "restingHeartRate": 57,
-      "hrvMs": 54.4,
-      "activeEnergyKcal": 433,
-      "exerciseMinutes": 53,
+      "steps": 6421,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 55.2,
+      "activeEnergyKcal": 214,
+      "exerciseMinutes": 18,
       "weightKg": 62.1,
       "vo2Max": 42.1,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 9799,
-          "sleepHours": 8,
-          "restingHeartRate": 57,
-          "hrvMs": 54.4,
-          "activeEnergyKcal": 433,
-          "exerciseMinutes": 53,
+          "steps": 6421,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 55.2,
+          "activeEnergyKcal": 214,
+          "exerciseMinutes": 18,
           "weightKg": 62.1,
           "vo2Max": 42.1
         },
         "iPhone": {
-          "steps": 6751
+          "steps": 4419
         }
       }
     },
     {
       "date": "2026-12-06",
-      "steps": 10691,
-      "sleepHours": 8,
+      "steps": 6378,
+      "sleepHours": 5.8,
       "restingHeartRate": 57,
-      "hrvMs": 55.9,
-      "activeEnergyKcal": 463,
-      "exerciseMinutes": 33,
+      "hrvMs": 53.5,
+      "activeEnergyKcal": 218,
+      "exerciseMinutes": 15,
       "weightKg": 62.1,
       "src": {
         "Apple Watch": {
-          "steps": 10691,
-          "sleepHours": 8,
+          "steps": 6378,
+          "sleepHours": 5.8,
           "restingHeartRate": 57,
-          "hrvMs": 55.9,
-          "activeEnergyKcal": 463,
-          "exerciseMinutes": 33,
+          "hrvMs": 53.5,
+          "activeEnergyKcal": 218,
+          "exerciseMinutes": 15,
           "weightKg": 62.1
         },
         "iPhone": {
-          "steps": 7166
+          "steps": 4486
         }
       }
     },
     {
       "date": "2026-12-07",
-      "steps": 8553,
-      "sleepHours": 7.5,
+      "steps": 5814,
+      "sleepHours": 5.8,
       "restingHeartRate": 57,
-      "hrvMs": 52.7,
-      "activeEnergyKcal": 360,
-      "exerciseMinutes": 26,
+      "hrvMs": 52.8,
+      "activeEnergyKcal": 184,
+      "exerciseMinutes": 13,
       "weightKg": 62.1,
       "src": {
         "Apple Watch": {
-          "steps": 8553,
-          "sleepHours": 7.5,
+          "steps": 5814,
+          "sleepHours": 5.8,
           "restingHeartRate": 57,
-          "hrvMs": 52.7,
-          "activeEnergyKcal": 360,
-          "exerciseMinutes": 26,
+          "hrvMs": 52.8,
+          "activeEnergyKcal": 184,
+          "exerciseMinutes": 13,
           "weightKg": 62.1
         },
         "iPhone": {
-          "steps": 5777
+          "steps": 4082
         }
       }
     },
     {
       "date": "2026-12-08",
-      "steps": 9486,
-      "sleepHours": 7.6,
-      "restingHeartRate": 56,
-      "hrvMs": 50.7,
-      "activeEnergyKcal": 381,
-      "exerciseMinutes": 47,
+      "steps": 6071,
+      "sleepHours": 5.8,
+      "restingHeartRate": 57,
+      "hrvMs": 52,
+      "activeEnergyKcal": 199,
+      "exerciseMinutes": 16,
       "weightKg": 62.1,
       "vo2Max": 42,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 9486,
-          "sleepHours": 7.6,
-          "restingHeartRate": 56,
-          "hrvMs": 50.7,
-          "activeEnergyKcal": 381,
-          "exerciseMinutes": 47,
+          "steps": 6071,
+          "sleepHours": 5.8,
+          "restingHeartRate": 57,
+          "hrvMs": 52,
+          "activeEnergyKcal": 199,
+          "exerciseMinutes": 16,
           "weightKg": 62.1,
           "vo2Max": 42
         },
         "iPhone": {
-          "steps": 6796
+          "steps": 4620
         }
       }
     },
     {
       "date": "2026-12-09",
-      "steps": 7931,
-      "sleepHours": 7.4,
+      "steps": 6325,
+      "sleepHours": 5.8,
       "restingHeartRate": 56,
-      "hrvMs": 53.6,
-      "activeEnergyKcal": 345,
-      "exerciseMinutes": 20,
-      "weightKg": 62.1,
+      "hrvMs": 52,
+      "activeEnergyKcal": 203,
+      "exerciseMinutes": 12,
+      "weightKg": 62,
       "src": {
         "Apple Watch": {
-          "steps": 7931,
-          "sleepHours": 7.4,
+          "steps": 6325,
+          "sleepHours": 5.8,
           "restingHeartRate": 56,
-          "hrvMs": 53.6,
-          "activeEnergyKcal": 345,
-          "exerciseMinutes": 20,
-          "weightKg": 62.1
+          "hrvMs": 52,
+          "activeEnergyKcal": 203,
+          "exerciseMinutes": 12,
+          "weightKg": 62
         },
         "iPhone": {
-          "steps": 5875
+          "steps": 4878
         }
       }
     },
     {
       "date": "2026-12-10",
-      "steps": 7285,
-      "sleepHours": 7.5,
+      "steps": 5673,
+      "sleepHours": 5.8,
       "restingHeartRate": 55,
-      "hrvMs": 55.3,
-      "activeEnergyKcal": 324,
-      "exerciseMinutes": 41,
-      "weightKg": 62.1,
+      "hrvMs": 57.4,
+      "activeEnergyKcal": 184,
+      "exerciseMinutes": 16,
+      "weightKg": 62,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 7285,
-          "sleepHours": 7.5,
+          "steps": 5673,
+          "sleepHours": 5.8,
           "restingHeartRate": 55,
-          "hrvMs": 55.3,
-          "activeEnergyKcal": 324,
-          "exerciseMinutes": 41,
-          "weightKg": 62.1
+          "hrvMs": 57.4,
+          "activeEnergyKcal": 184,
+          "exerciseMinutes": 16,
+          "weightKg": 62
         },
         "iPhone": {
-          "steps": 5524
+          "steps": 4592
         }
       }
     },
     {
       "date": "2026-12-11",
-      "steps": 7106,
-      "sleepHours": 7.7,
-      "restingHeartRate": 56,
-      "hrvMs": 59.4,
-      "activeEnergyKcal": 308,
-      "exerciseMinutes": 18,
-      "weightKg": 62.1,
-      "vo2Max": 42,
+      "steps": 5052,
+      "sleepHours": 5.8,
+      "restingHeartRate": 55,
+      "hrvMs": 57,
+      "activeEnergyKcal": 170,
+      "exerciseMinutes": 9,
+      "weightKg": 62,
+      "vo2Max": 42.1,
       "src": {
         "Apple Watch": {
-          "steps": 7106,
-          "sleepHours": 7.7,
-          "restingHeartRate": 56,
-          "hrvMs": 59.4,
-          "activeEnergyKcal": 308,
-          "exerciseMinutes": 18,
-          "weightKg": 62.1,
-          "vo2Max": 42
+          "steps": 5052,
+          "sleepHours": 5.8,
+          "restingHeartRate": 55,
+          "hrvMs": 57,
+          "activeEnergyKcal": 170,
+          "exerciseMinutes": 9,
+          "weightKg": 62,
+          "vo2Max": 42.1
         },
         "iPhone": {
-          "steps": 5679
+          "steps": 3768
         }
       }
     },
     {
       "date": "2026-12-12",
-      "steps": 10020,
-      "sleepHours": 8,
+      "steps": 6190,
+      "sleepHours": 5.8,
       "restingHeartRate": 55,
-      "hrvMs": 57.2,
-      "activeEnergyKcal": 448,
-      "exerciseMinutes": 45,
-      "weightKg": 62,
+      "hrvMs": 57.5,
+      "activeEnergyKcal": 212,
+      "exerciseMinutes": 14,
+      "weightKg": 61.9,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 10020,
-          "sleepHours": 8,
+          "steps": 6190,
+          "sleepHours": 5.8,
           "restingHeartRate": 55,
-          "hrvMs": 57.2,
-          "activeEnergyKcal": 448,
-          "exerciseMinutes": 45,
-          "weightKg": 62
+          "hrvMs": 57.5,
+          "activeEnergyKcal": 212,
+          "exerciseMinutes": 14,
+          "weightKg": 61.9
         },
         "iPhone": {
-          "steps": 7756
+          "steps": 4609
         }
       }
     },
     {
       "date": "2026-12-13",
-      "steps": 9535,
-      "sleepHours": 8.3,
-      "restingHeartRate": 54,
-      "hrvMs": 58.6,
-      "activeEnergyKcal": 431,
-      "exerciseMinutes": 22,
-      "weightKg": 62.1,
+      "steps": 6458,
+      "sleepHours": 5.8,
+      "restingHeartRate": 55,
+      "hrvMs": 60.8,
+      "activeEnergyKcal": 215,
+      "exerciseMinutes": 11,
+      "weightKg": 61.9,
       "src": {
         "Apple Watch": {
-          "steps": 9535,
-          "sleepHours": 8.3,
-          "restingHeartRate": 54,
-          "hrvMs": 58.6,
-          "activeEnergyKcal": 431,
-          "exerciseMinutes": 22,
-          "weightKg": 62.1
+          "steps": 6458,
+          "sleepHours": 5.8,
+          "restingHeartRate": 55,
+          "hrvMs": 60.8,
+          "activeEnergyKcal": 215,
+          "exerciseMinutes": 11,
+          "weightKg": 61.9
         },
         "iPhone": {
-          "steps": 6883
+          "steps": 4510
         }
       }
     },
     {
       "date": "2026-12-14",
-      "steps": 8126,
-      "sleepHours": 7.8,
-      "restingHeartRate": 55,
-      "hrvMs": 58.1,
-      "activeEnergyKcal": 349,
-      "exerciseMinutes": 18,
-      "weightKg": 61.9,
+      "steps": 6264,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 60.4,
+      "activeEnergyKcal": 202,
+      "exerciseMinutes": 8,
+      "weightKg": 62,
       "vo2Max": 42.1,
       "src": {
         "Apple Watch": {
-          "steps": 8126,
-          "sleepHours": 7.8,
-          "restingHeartRate": 55,
-          "hrvMs": 58.1,
-          "activeEnergyKcal": 349,
-          "exerciseMinutes": 18,
-          "weightKg": 61.9,
+          "steps": 6264,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 60.4,
+          "activeEnergyKcal": 202,
+          "exerciseMinutes": 8,
+          "weightKg": 62,
           "vo2Max": 42.1
         },
         "iPhone": {
-          "steps": 5404
+          "steps": 4402
         }
       }
     },
     {
       "date": "2026-12-15",
-      "steps": 9168,
-      "sleepHours": 7.9,
-      "restingHeartRate": 57,
-      "hrvMs": 55,
-      "activeEnergyKcal": 380,
-      "exerciseMinutes": 41,
-      "weightKg": 62,
+      "steps": 6506,
+      "sleepHours": 5.8,
+      "restingHeartRate": 56,
+      "hrvMs": 57.7,
+      "activeEnergyKcal": 203,
+      "exerciseMinutes": 14,
+      "weightKg": 61.9,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 9168,
-          "sleepHours": 7.9,
-          "restingHeartRate": 57,
-          "hrvMs": 55,
-          "activeEnergyKcal": 380,
-          "exerciseMinutes": 41,
-          "weightKg": 62
+          "steps": 6506,
+          "sleepHours": 5.8,
+          "restingHeartRate": 56,
+          "hrvMs": 57.7,
+          "activeEnergyKcal": 203,
+          "exerciseMinutes": 14,
+          "weightKg": 61.9
         },
         "iPhone": {
-          "steps": 6232
+          "steps": 4620
         }
       }
     },
     {
       "date": "2026-12-16",
-      "steps": 8764,
-      "sleepHours": 7.6,
+      "steps": 6312,
+      "sleepHours": 5.8,
       "restingHeartRate": 57,
-      "hrvMs": 53.3,
-      "activeEnergyKcal": 370,
-      "exerciseMinutes": 19,
-      "weightKg": 61.9,
+      "hrvMs": 56.7,
+      "activeEnergyKcal": 199,
+      "exerciseMinutes": 10,
+      "weightKg": 62,
       "src": {
         "Apple Watch": {
-          "steps": 8764,
-          "sleepHours": 7.6,
+          "steps": 6312,
+          "sleepHours": 5.8,
           "restingHeartRate": 57,
-          "hrvMs": 53.3,
-          "activeEnergyKcal": 370,
-          "exerciseMinutes": 19,
-          "weightKg": 61.9
+          "hrvMs": 56.7,
+          "activeEnergyKcal": 199,
+          "exerciseMinutes": 10,
+          "weightKg": 62
         },
         "iPhone": {
-          "steps": 5923
+          "steps": 4235
         }
       }
     },
     {
       "date": "2026-12-17",
-      "steps": 8085,
-      "sleepHours": 6.6,
+      "steps": 5670,
+      "sleepHours": 5.8,
       "restingHeartRate": 62,
       "hrvMs": 49,
-      "activeEnergyKcal": 346,
-      "exerciseMinutes": 44,
+      "activeEnergyKcal": 186,
+      "exerciseMinutes": 14,
       "weightKg": 61.9,
       "vo2Max": 42.1,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 8085,
-          "sleepHours": 6.6,
+          "steps": 5670,
+          "sleepHours": 5.8,
           "restingHeartRate": 62,
           "hrvMs": 49,
-          "activeEnergyKcal": 346,
-          "exerciseMinutes": 44,
+          "activeEnergyKcal": 186,
+          "exerciseMinutes": 14,
           "weightKg": 61.9,
           "vo2Max": 42.1
         },
         "iPhone": {
-          "steps": 5948
+          "steps": 4293
         }
       }
     },
     {
       "date": "2026-12-18",
-      "steps": 7690,
-      "sleepHours": 6.2,
+      "steps": 5489,
+      "sleepHours": 5.8,
       "restingHeartRate": 64,
       "hrvMs": 45,
-      "activeEnergyKcal": 325,
-      "exerciseMinutes": 23,
+      "activeEnergyKcal": 189,
+      "exerciseMinutes": 12,
       "weightKg": 61.9,
       "src": {
         "Apple Watch": {
-          "steps": 7690,
-          "sleepHours": 6.2,
+          "steps": 5489,
+          "sleepHours": 5.8,
           "restingHeartRate": 64,
           "hrvMs": 45,
-          "activeEnergyKcal": 325,
-          "exerciseMinutes": 23,
+          "activeEnergyKcal": 189,
+          "exerciseMinutes": 12,
           "weightKg": 61.9
         },
         "iPhone": {
-          "steps": 6053
+          "steps": 4263
         }
       }
     },
     {
       "date": "2026-12-19",
-      "steps": 10036,
-      "sleepHours": 5.9,
+      "steps": 6081,
+      "sleepHours": 5.8,
       "restingHeartRate": 66,
       "hrvMs": 42,
-      "activeEnergyKcal": 440,
-      "exerciseMinutes": 54,
-      "weightKg": 61.9,
-      "vo2Max": 42.3,
+      "activeEnergyKcal": 211,
+      "exerciseMinutes": 20,
+      "weightKg": 61.8,
+      "vo2Max": 42.2,
       "workoutCount": 1,
       "src": {
         "Apple Watch": {
-          "steps": 10036,
-          "sleepHours": 5.9,
+          "steps": 6081,
+          "sleepHours": 5.8,
           "restingHeartRate": 66,
           "hrvMs": 42,
-          "activeEnergyKcal": 440,
-          "exerciseMinutes": 54,
-          "weightKg": 61.9,
-          "vo2Max": 42.3
+          "activeEnergyKcal": 211,
+          "exerciseMinutes": 20,
+          "weightKg": 61.8,
+          "vo2Max": 42.2
         },
         "iPhone": {
-          "steps": 7925
+          "steps": 4732
         }
       }
     }
@@ -875,140 +875,140 @@
       "type": "Walking",
       "label": "户外步行",
       "start": "2026-11-21 10:10:00 +0000",
-      "end": "2026-11-21 10:52:00 +0000",
+      "end": "2026-11-21 10:27:00 +0000",
       "day": "2026-11-21",
-      "durationMin": 42,
+      "durationMin": 17,
       "sourceName": "Apple Watch",
-      "energyKcal": 178,
-      "distanceKm": 3.4
+      "energyKcal": 76,
+      "distanceKm": 1.3
     },
     {
       "type": "FunctionalStrengthTraining",
       "label": "力量训练",
       "start": "2026-11-24 19:00:00 +0000",
-      "end": "2026-11-24 19:39:00 +0000",
+      "end": "2026-11-24 19:15:00 +0000",
       "day": "2026-11-24",
-      "durationMin": 39,
+      "durationMin": 15,
       "sourceName": "Apple Watch",
-      "energyKcal": 211
+      "energyKcal": 90
     },
     {
       "type": "Running",
       "label": "户外跑步",
       "start": "2026-11-26 07:20:00 +0000",
-      "end": "2026-11-26 07:52:00 +0000",
+      "end": "2026-11-26 07:36:00 +0000",
       "day": "2026-11-26",
-      "durationMin": 32,
+      "durationMin": 16,
       "sourceName": "Apple Watch",
-      "energyKcal": 320,
-      "distanceKm": 4.9
+      "energyKcal": 144,
+      "distanceKm": 1.9
     },
     {
       "type": "Walking",
       "label": "户外步行",
       "start": "2026-11-28 10:10:00 +0000",
-      "end": "2026-11-28 10:53:00 +0000",
+      "end": "2026-11-28 10:27:00 +0000",
       "day": "2026-11-28",
-      "durationMin": 43,
+      "durationMin": 17,
       "sourceName": "Apple Watch",
-      "energyKcal": 156,
-      "distanceKm": 3.3
+      "energyKcal": 65,
+      "distanceKm": 1.3
     },
     {
       "type": "FunctionalStrengthTraining",
       "label": "力量训练",
       "start": "2026-12-01 19:00:00 +0000",
-      "end": "2026-12-01 19:38:00 +0000",
+      "end": "2026-12-01 19:15:00 +0000",
       "day": "2026-12-01",
-      "durationMin": 38,
+      "durationMin": 15,
       "sourceName": "Apple Watch",
-      "energyKcal": 235
+      "energyKcal": 107
     },
     {
       "type": "Running",
       "label": "户外跑步",
       "start": "2026-12-03 07:20:00 +0000",
-      "end": "2026-12-03 07:58:00 +0000",
+      "end": "2026-12-03 07:39:00 +0000",
       "day": "2026-12-03",
-      "durationMin": 38,
+      "durationMin": 19,
       "sourceName": "Apple Watch",
-      "energyKcal": 307,
-      "distanceKm": 5
+      "energyKcal": 136,
+      "distanceKm": 1.9
     },
     {
       "type": "Walking",
       "label": "户外步行",
       "start": "2026-12-05 10:10:00 +0000",
-      "end": "2026-12-05 10:56:00 +0000",
+      "end": "2026-12-05 10:28:00 +0000",
       "day": "2026-12-05",
-      "durationMin": 46,
+      "durationMin": 18,
       "sourceName": "Apple Watch",
-      "energyKcal": 163,
-      "distanceKm": 3.3
+      "energyKcal": 69,
+      "distanceKm": 1.3
     },
     {
       "type": "FunctionalStrengthTraining",
       "label": "力量训练",
       "start": "2026-12-08 19:00:00 +0000",
-      "end": "2026-12-08 19:38:00 +0000",
+      "end": "2026-12-08 19:14:00 +0000",
       "day": "2026-12-08",
-      "durationMin": 38,
+      "durationMin": 14,
       "sourceName": "Apple Watch",
-      "energyKcal": 207
+      "energyKcal": 86
     },
     {
       "type": "Running",
       "label": "户外跑步",
       "start": "2026-12-10 07:20:00 +0000",
-      "end": "2026-12-10 07:50:00 +0000",
+      "end": "2026-12-10 07:35:00 +0000",
       "day": "2026-12-10",
-      "durationMin": 30,
+      "durationMin": 15,
       "sourceName": "Apple Watch",
-      "energyKcal": 297,
-      "distanceKm": 5.7
+      "energyKcal": 130,
+      "distanceKm": 2.2
     },
     {
       "type": "Walking",
       "label": "户外步行",
       "start": "2026-12-12 10:10:00 +0000",
-      "end": "2026-12-12 10:55:00 +0000",
+      "end": "2026-12-12 10:28:00 +0000",
       "day": "2026-12-12",
-      "durationMin": 45,
+      "durationMin": 18,
       "sourceName": "Apple Watch",
-      "energyKcal": 182,
-      "distanceKm": 3.8
+      "energyKcal": 78,
+      "distanceKm": 1.5
     },
     {
       "type": "FunctionalStrengthTraining",
       "label": "力量训练",
       "start": "2026-12-15 19:00:00 +0000",
-      "end": "2026-12-15 19:43:00 +0000",
+      "end": "2026-12-15 19:17:00 +0000",
       "day": "2026-12-15",
-      "durationMin": 43,
+      "durationMin": 17,
       "sourceName": "Apple Watch",
-      "energyKcal": 223
+      "energyKcal": 99
     },
     {
       "type": "Running",
       "label": "户外跑步",
       "start": "2026-12-17 07:20:00 +0000",
-      "end": "2026-12-17 07:50:00 +0000",
+      "end": "2026-12-17 07:35:00 +0000",
       "day": "2026-12-17",
-      "durationMin": 30,
+      "durationMin": 15,
       "sourceName": "Apple Watch",
-      "energyKcal": 290,
-      "distanceKm": 5.4
+      "energyKcal": 126,
+      "distanceKm": 2.1
     },
     {
       "type": "Walking",
       "label": "户外步行",
       "start": "2026-12-19 10:10:00 +0000",
-      "end": "2026-12-19 10:59:00 +0000",
+      "end": "2026-12-19 10:29:00 +0000",
       "day": "2026-12-19",
-      "durationMin": 49,
+      "durationMin": 19,
       "sourceName": "Apple Watch",
-      "energyKcal": 180,
-      "distanceKm": 3.2
+      "energyKcal": 78,
+      "distanceKm": 1.2
     }
   ]
 }
