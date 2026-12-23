@@ -8,9 +8,36 @@
 
 ## 安装
 
-需要 **DSH 0.3.0-rc.4** 或与 `engines.dsh` 兼容的版本。可以直接从 GitHub 安装，不需要等待 npm 发布。
+需要 **DSH 0.3.0-rc.4** 或与 `engines.dsh` 兼容的版本。
 
-在 DSH 里对助手说：
+### 通过 npm 安装和更新
+
+npm 包：[`dsh-health-workbench`](https://www.npmjs.com/package/dsh-health-workbench)
+
+在 DSH 的 **插件 → 添加插件** 中输入 `dsh-health-workbench` 安装并启用；或者，使用与 DSH 同版本的 `dsh` CLI：
+
+```sh
+dsh plugin --profile desktop add dsh-health-workbench
+```
+
+更新：
+
+- 打开 DSH 的 **插件** 页面，进入 **健康工作台 / Health workbench** 的 **版本** 区块，检查并点击 **更新**。
+- 或者在终端运行：
+
+```sh
+dsh plugin --profile desktop update dsh-health-workbench
+```
+
+`update` 会按当前依赖范围更新；如果以后发布到新的 0.x 次版本或主版本，可以运行：
+
+```sh
+dsh plugin --profile desktop add dsh-health-workbench@latest
+```
+
+### 从 GitHub 安装
+
+如果不想走 npm，也可以直接从 GitHub 安装。在 DSH 里对助手说：
 
 > 用 `plugin_manager` 的 `install_bundle` 安装 GitHub 插件 `github:raink/dsh-health-workbench`
 
@@ -20,13 +47,13 @@
 dsh plugin --profile desktop add github:raink/dsh-health-workbench
 ```
 
-`desktop` 可以换成你实际使用的 profile 名。建议固定到一个完整提交，避免 `main` 后续变化改变安装内容：
+建议固定到一个完整提交，避免 `main` 后续变化改变安装内容：
 
 ```sh
 dsh plugin --profile desktop add github:raink/dsh-health-workbench#<完整 commit SHA>
 ```
 
-安装完成后重启 DSH，打开左侧栏的 **健康**。插件没有构建步骤，不需要授权 prepare 脚本；DSH 会在安装时检查 `engines.dsh`。如果 `dsh` CLI 版本低于 0.3.0-rc.4，安装会被拒绝，请升级 CLI 或改用 DSH Desktop 里的插件管理器。
+`desktop` 可以换成你实际使用的 profile 名。安装完成后如果界面提示需要重启，请重启 DSH，然后打开左侧栏的 **健康**。插件没有构建步骤，不需要授权 prepare 脚本；DSH 会在安装时检查 `engines.dsh`。如果 `dsh` CLI 版本低于 0.3.0-rc.4，安装会被拒绝，请升级 CLI 或改用 DSH Desktop 里的插件管理器。
 
 ## 更多截图
 
